@@ -1,0 +1,33 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.container {
+    max-width: 900px;
+}
+
+h1 {
+    color: #343a40;
+    font-weight: 300;
+}
+
+.table th {
+    background-color: #343a40;
+    color: white;
+}
+
+.btn-sm {
+    margin-right: 5px;
+}
+
+form {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+#cancelBtn {
+    margin-left: 10px;
+}
